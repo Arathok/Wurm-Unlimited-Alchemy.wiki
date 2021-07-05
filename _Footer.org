@@ -1,0 +1,34 @@
+** Is your Wurm life deplete of joy?
+** Are you the towns Alchemist and are just being used to make metric tons of Lye and concrete?
+** The only color in your life is the 45 QL gonorrhea red that you mixed up?
+
+*** Rejoice! This mod finally brings back the joy of mixing potions to Wurm!
+
+Use your Foraging and Botanizing Skill to gather ingredients! Almost all Foraged/Botanized Items can result in a potion.
+Craft Phials and Alchemical Compound to prepare for making potions.
+Use potions to give yourself an edge in any situation or to sell them and become a real alchemist!
+
+***Features:
+Usage of Natural Substances skill to create herb mixtures.
+Usage of Alchemy Skill to make the Alchemical Compound, potion precursors and potions.
+-> Alchemy and Natural Substances become a viable skill line for RP and to make money
+
+
+Potion effects could be also described as "cheap way to get spells without being a priest"
+To counter that i tried to balance everything as best as i can to not cause priests to become useless.
+
+***BALANCING
+
+Consuming any potion results in a 2 minute cooldown, during which you can not consume a potion. (Toxicity :P)
+
+Potion effect/duration is based on QL of the potion. QL basically equals spell power
+
+A potion is the result of a complex order of steps and intermediate items. You can store all of them in bulk but you still have to make them.
+Alchemical Compound uses an item that is a bit harder to come buy, but not impossible to find.
+
+Potions have a natural difficulty. A potion of Healing will become accessible early but a potion of Strength will have a difficulty of 50 (making it impossible to craft at lower Alchemy levels, based on the QL of the used ingredients).
+
+The process of making the potion uses different skills and only if all of them are raised enough (Foraging / Botanizing / Alchemy / Natural Substances) you can expect a high ql potion.
+Overall QL is capped by Alchemy skill level.
+
+The result is, that priests can get higher spell powers earlier and more frequently, while the alchemist needs a (RP) life of dedication and practice.
