@@ -8,7 +8,7 @@ Use your Foraging and Botanizing Skill to gather ingredients! Almost all Foraged
 Craft Phials and Alchemical Compound to prepare for making potions.
 Use potions to give yourself an edge in any situation or to sell them and become a real alchemist!
 
-***Features:
+*** Features:
 Usage of Natural Substances skill to create herb mixtures.
 Usage of Alchemy Skill to make the Alchemical Compound, potion precursors and potions.
 -> Alchemy and Natural Substances become a viable skill line for RP and to make money
@@ -17,7 +17,7 @@ Usage of Alchemy Skill to make the Alchemical Compound, potion precursors and po
 Potion effects could be also described as "cheap way to get spells without being a priest"
 To counter that i tried to balance everything as best as i can to not cause priests to become useless.
 
-***BALANCING
+*** BALANCING
 
 Consuming any potion results in a 2 minute cooldown, during which you can not consume a potion. (Toxicity :P)
 
