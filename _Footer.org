@@ -1,25 +1,27 @@
-** Is your Wurm life deplete of joy?
+**  Is your Wurm life deplete of joy?
 ** Are you the towns Alchemist and are just being used to make metric tons of Lye and concrete?
 ** The only color in your life is the 45 QL gonorrhea red that you mixed up?
 
-*** Rejoice! This mod finally brings back the joy of mixing potions to Wurm!
+*** Rejoice! This mod finally brings back the joy of mixing potions and poisons to Wurm!
 
 Use your Foraging and Botanizing Skill to gather ingredients! Almost all Foraged/Botanized Items can result in a potion.
 Craft Phials and Alchemical Compound to prepare for making potions.
 Use potions to give yourself an edge in any situation or to sell them and become a real alchemist!
 
 *** FEATURES:
-Usage of Natural Substances skill to create herb mixtures.
-Usage of Alchemy Skill to make the Alchemical Compound, potion precursors and potions.
--> Alchemy and Natural Substances become a viable skill line for RP and to make money
+1. Usage of Natural Substances skill to create herb mixtures or pastes from animal fat.
+1. Usage of Alchemy Skill to make the Alchemical Compound, potion precursors, potions and oil.
+1. -> Alchemy and Natural Substances become a viable skill line for RP and to make money
 
+1. Fully Configurable
+1. Addiction and withdrawal effects!
 
-Potion effects could be also described as "cheap way to get spells without being a priest"
-To counter that i tried to balance everything as best as i can to not cause priests to become useless.
+1. Potion effects could be also described as "cheap way to get spells without being a priest handmade as a craftsman/craftswoman based on skill and quality" while oils (think Witcher) are temporary weapon and arrow enchantments. (If you are a priest check out BALANCING)
+1. Explore the new recipes by looking for paste  / mixture / phial in your crafting helper [N]!
 
 *** BALANCING:
 
-Consuming any potion results in a 2 minute cooldown, during which you can not consume a potion. (Toxicity :P)
+Consuming any potion results in a 5 minute cooldown, during which you can not consume a potion. (Toxicity :P)
 
 Potion effect/duration is based on QL of the potion. QL basically equals spell power
 
