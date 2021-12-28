@@ -28,6 +28,9 @@ If you have any Questions contact me through issues here or on Discord Arathok#1
 1. Potion effects could be also described as "cheap way to get spells without being a priest handmade as a craftsman/craftswoman based on skill and quality" while oils (think Witcher) are temporary weapon and arrow enchantments. (If you are a priest check out BALANCING)
 1. Explore the new recipes by looking for paste  / mixture / phial in your crafting helper [N]!
 
+
+2
+
 *** BALANCING:
 
 Consuming any potion results in a 5 minute cooldown, during which you can not consume a potion. (Toxicity :P)
