@@ -46,3 +46,6 @@ The process of making the potion uses different skills and only if all of them a
 Overall QL is capped by Alchemy skill level.
 
 The result is, that priests can get higher spell powers earlier and more frequently, while the alchemist needs a (RP) life of dedication and practice.
+
+FOR SERVER OWNERS: IF YOU HAVE AN ISSUE PLEASE CHECK YOUR ALCHEMY VERSION BY TYPING /AlchemyVersion in local chat
+and reference to that version when contacting me about issues.
